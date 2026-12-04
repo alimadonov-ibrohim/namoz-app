@@ -1,0 +1,267 @@
+/* ============================================================
+   Backend integration layer: auth UI, status badges, modals.
+   Loaded after the main stylesheet, so it can reuse CSS vars.
+   ============================================================ */
+
+.api-user-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid rgba(201, 161, 90, 0.45);
+  background: rgba(201, 161, 90, 0.12);
+  color: var(--gold-bright, #e0b96c);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.api-user-btn:hover { background: rgba(201, 161, 90, 0.24); }
+
+.api-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  margin-left: 8px;
+  vertical-align: middle;
+  border: 1px solid transparent;
+}
+
+.api-badge::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.api-badge.online {
+  color: #0f7b5f;
+  background: rgba(15, 123, 95, 0.12);
+  border-color: rgba(15, 123, 95, 0.3);
+}
+
+.api-badge.offline {
+  color: #b3641b;
+  background: rgba(179, 100, 27, 0.12);
+  border-color: rgba(179, 100, 27, 0.3);
+}
+
+body.dark .api-badge.online { color: #57d3a3; }
+body.dark .api-badge.offline { color: #f2b566; }
+
+.api-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background: rgba(4, 22, 20, 0.62);
+  backdrop-filter: blur(3px);
+}
+
+.api-modal {
+  width: 100%;
+  max-width: 420px;
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  background: var(--paper, #fffdf7);
+  color: var(--ink, #23302e);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.32);
+  border: 1px solid rgba(201, 161, 90, 0.35);
+}
+
+body.dark .api-modal {
+  background: #10201e;
+  color: #e8e3d6;
+}
+
+.api-modal h2 {
+  font-family: "Amiri", serif;
+  color: var(--head, #0b3b36);
+  font-size: 22px;
+  margin: 0 0 4px;
+}
+
+body.dark .api-modal h2 { color: var(--gold-bright, #e0b96c); }
+
+.api-modal p.api-sub {
+  margin: 0 0 16px;
+  font-size: 13px;
+  color: var(--ink-soft, #5d6b68);
+}
+
+.api-modal label {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: var(--ink-soft, #5d6b68);
+}
+
+.api-modal input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(11, 59, 54, 0.2);
+  background: #fff;
+  color: var(--ink, #23302e);
+  font: inherit;
+  margin-bottom: 12px;
+}
+
+body.dark .api-modal input {
+  background: #0a1716;
+  border-color: rgba(201, 161, 90, 0.25);
+  color: #e8e3d6;
+}
+
+.api-modal .api-row { display: flex; gap: 10px; }
+.api-modal .api-row > * { flex: 1; }
+
+.api-modal button.api-primary,
+.api-modal button.api-ghost {
+  border-radius: 10px;
+  padding: 10px 14px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.api-modal button.api-primary {
+  background: var(--teal-deep, #0b3b36);
+  color: var(--gold-bright, #e0b96c);
+  border: none;
+  width: 100%;
+}
+
+.api-modal button.api-primary:disabled { opacity: 0.6; cursor: wait; }
+
+.api-modal button.api-ghost {
+  background: transparent;
+  color: inherit;
+  border: 1px solid rgba(11, 59, 54, 0.25);
+}
+
+.api-modal .api-error {
+  color: #b42318;
+  font-size: 12.5px;
+  margin: 0 0 10px;
+  min-height: 16px;
+}
+
+.api-modal .api-hint {
+  font-size: 11.5px;
+  color: var(--ink-soft, #5d6b68);
+  margin-top: 10px;
+}
+
+.api-modal .api-switch {
+  margin-top: 14px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.api-modal .api-switch button {
+  background: none;
+  border: none;
+  color: var(--teal-deep, #0b3b36);
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+body.dark .api-modal .api-switch button { color: var(--gold-bright, #e0b96c); }
+
+.api-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.api-stat {
+  background: rgba(201, 161, 90, 0.1);
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+}
+
+.api-stat b { display: block; font-size: 18px; color: var(--head, #0b3b36); }
+body.dark .api-stat b { color: var(--gold-bright, #e0b96c); }
+.api-stat span { font-size: 11px; color: var(--ink-soft, #5d6b68); }
+
+.api-mosque-list {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 7px;
+  text-align: left;
+}
+
+/* ---- Mobile header: keep brand + actions inside the viewport ---- */
+@media (max-width: 600px) {
+  .app-header { padding: 8px 12px; }
+  .app-brand { gap: 6px; font-size: 13px; }
+  .app-header-actions { gap: 6px; }
+  .api-badge { display: none; }
+  .lang-switch { gap: 4px; margin-left: 0; }
+  .lang-btn { padding: 6px 8px; font-size: 11.5px; }
+  .api-user-btn { padding: 5px 9px; font-size: 12px; max-width: 92px; }
+}
+
+@media (max-width: 380px) {
+  .app-brand span { display: none; }
+  .lang-btn { padding: 5px 7px; }
+}
+
+.api-mosque-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  background: rgba(201, 161, 90, 0.1);
+  font-size: 12.5px;
+}
+
+.api-mosque-list a { color: var(--teal-deep, #0b3b36); font-weight: 700; text-decoration: none; }
+body.dark .api-mosque-list a { color: var(--gold-bright, #e0b96c); }
+
+.api-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 86px;
+  transform: translateX(-50%);
+  z-index: 10000;
+  background: #0b3b36;
+  color: #f7f1e1;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  max-width: calc(100vw - 30px);
+  text-align: center;
+}
+
+.api-toast.show { opacity: 1; transform: translateX(-50%) translateY(-6px); }

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-1/
+venv/
+.env
+
+# Database
+data/*.db
+data/*.sqlite3
+data/namoz.db
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Android build
+android-apk/.gradle/
+android-apk/build/
+android-apk/app/build/
+android-apk/local.properties
+android-apk/.idea/
+android-apk/*.iml
+android-apk/app/*.iml
+
+# Vercel
+.vercel

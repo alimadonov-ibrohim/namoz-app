@@ -1,0 +1,2440 @@
+{
+  "prayers": [
+    {
+      "id": "bomdod",
+      "name": {
+        "uz": "Bomdod",
+        "ru": "Фаджр",
+        "en": "Fajr"
+      },
+      "time": {
+        "uz": "Tong saharda, quyosh chiqishidan oldin",
+        "ru": "На рассвете, до восхода солнца",
+        "en": "At dawn, before sunrise"
+      },
+      "rows": [
+        {
+          "count": 2,
+          "type": "sunnat",
+          "title": {
+            "uz": "2 rakat sunnat",
+            "ru": "2 ракаата сунна",
+            "en": "2 rak'ahs sunnah"
+          },
+          "desc": {
+            "uz": "Farzdan oldin o'qiladi, juda muakkad.",
+            "ru": "Читается перед фардом, весьма подтверждённая сунна.",
+            "en": "Performed before the fard; a strongly emphasized sunnah."
+          }
+        },
+        {
+          "count": 2,
+          "type": "farz",
+          "title": {
+            "uz": "2 rakat farz",
+            "ru": "2 ракаата фард",
+            "en": "2 rak'ahs fard"
+          },
+          "desc": {
+            "uz": "Jamoat bilan yoki yakka o'zi o'qiladi.",
+            "ru": "Читается в джамаате или в одиночку.",
+            "en": "Performed in congregation or individually."
+          }
+        }
+      ],
+      "note": {
+        "uz": "Bomdod namozi jami 4 rakatdan iborat: 2 sunnat + 2 farz.",
+        "ru": "Всего в намазе Фаджр 4 ракаата: 2 сунна + 2 фард.",
+        "en": "Fajr prayer totals 4 rak'ahs: 2 sunnah + 2 fard."
+      }
+    },
+    {
+      "id": "peshin",
+      "name": {
+        "uz": "Peshin",
+        "ru": "Зухр",
+        "en": "Dhuhr"
+      },
+      "time": {
+        "uz": "Quyosh tikkadan og'ganda",
+        "ru": "Когда солнце начинает клониться от зенита",
+        "en": "When the sun passes its zenith"
+      },
+      "rows": [
+        {
+          "count": 4,
+          "type": "sunnat",
+          "title": {
+            "uz": "4 rakat sunnat",
+            "ru": "4 ракаата сунна",
+            "en": "4 rak'ahs sunnah"
+          },
+          "desc": {
+            "uz": "Farzdan oldin o'qiladigan muakkad sunnat.",
+            "ru": "Подтверждённая сунна перед фардом.",
+            "en": "An emphasized sunnah before the fard."
+          }
+        },
+        {
+          "count": 4,
+          "type": "farz",
+          "title": {
+            "uz": "4 rakat farz",
+            "ru": "4 ракаата фард",
+            "en": "4 rak'ahs fard"
+          },
+          "desc": {
+            "uz": "Kunning asosiy farz namozi.",
+            "ru": "Основной обязательный намаз дня.",
+            "en": "The main obligatory prayer of the day."
+          }
+        },
+        {
+          "count": 2,
+          "type": "sunnat",
+          "title": {
+            "uz": "2 rakat sunnat",
+            "ru": "2 ракаата сунна",
+            "en": "2 rak'ahs sunnah"
+          },
+          "desc": {
+            "uz": "Farzdan keyin o'qiladi.",
+            "ru": "Читается после фарда.",
+            "en": "Performed after the fard."
+          }
+        }
+      ],
+      "note": {
+        "uz": "Peshin namozi jami 10 rakat: 4 sunnat + 4 farz + 2 sunnat.",
+        "ru": "Всего в намазе Зухр 10 ракаатов: 4 сунна + 4 фард + 2 сунна.",
+        "en": "Dhuhr prayer totals 10 rak'ahs: 4 sunnah + 4 fard + 2 sunnah."
+      }
+    },
+    {
+      "id": "asr",
+      "name": {
+        "uz": "Asr",
+        "ru": "Аср",
+        "en": "Asr"
+      },
+      "time": {
+        "uz": "Soyalar uzayib, kunning ikkinchi yarmida",
+        "ru": "Во второй половине дня, когда тени удлиняются",
+        "en": "In the afternoon, as shadows lengthen"
+      },
+      "rows": [
+        {
+          "count": 4,
+          "type": "sunnat",
+          "title": {
+            "uz": "4 rakat sunnat",
+            "ru": "4 ракаата сунна",
+            "en": "4 rak'ahs sunnah"
+          },
+          "desc": {
+            "uz": "Farzdan oldin o'qiladi (g'ayri muakkad).",
+            "ru": "Читается перед фардом (неподтверждённая сунна).",
+            "en": "Performed before the fard (a non-emphasized sunnah)."
+          }
+        },
+        {
+          "count": 4,
+          "type": "farz",
+          "title": {
+            "uz": "4 rakat farz",
+            "ru": "4 ракаата фард",
+            "en": "4 rak'ahs fard"
+          },
+          "desc": {
+            "uz": "Asr namozining farzi.",
+            "ru": "Обязательная часть намаза Аср.",
+            "en": "The obligatory part of the Asr prayer."
+          }
+        }
+      ],
+      "note": {
+        "uz": "Asr namozi jami 8 rakat: 4 sunnat + 4 farz. Asrdan keyin nafl namoz o'qilmaydi.",
+        "ru": "Всего в намазе Аср 8 ракаатов: 4 сунна + 4 фард. После Аср дополнительные намазы не читаются.",
+        "en": "Asr prayer totals 8 rak'ahs: 4 sunnah + 4 fard. No voluntary prayers are performed after Asr."
+      }
+    },
+    {
+      "id": "shom",
+      "name": {
+        "uz": "Shom",
+        "ru": "Магриб",
+        "en": "Maghrib"
+      },
+      "time": {
+        "uz": "Quyosh botgandan darhol keyin",
+        "ru": "Сразу после захода солнца",
+        "en": "Immediately after sunset"
+      },
+      "rows": [
+        {
+          "count": 3,
+          "type": "farz",
+          "title": {
+            "uz": "3 rakat farz",
+            "ru": "3 ракаата фард",
+            "en": "3 rak'ahs fard"
+          },
+          "desc": {
+            "uz": "Vaqti tor bo'lgani uchun avval farz o'qiladi.",
+            "ru": "Так как время ограничено, сначала читается фард.",
+            "en": "Since the time window is short, the fard is prayed first."
+          }
+        },
+        {
+          "count": 2,
+          "type": "sunnat",
+          "title": {
+            "uz": "2 rakat sunnat",
+            "ru": "2 ракаата сунна",
+            "en": "2 rak'ahs sunnah"
+          },
+          "desc": {
+            "uz": "Farzdan keyin o'qiladi.",
+            "ru": "Читается после фарда.",
+            "en": "Performed after the fard."
+          }
+        }
+      ],
+      "note": {
+        "uz": "Shom namozi jami 5 rakat: 3 farz + 2 sunnat.",
+        "ru": "Всего в намазе Магриб 5 ракаатов: 3 фард + 2 сунна.",
+        "en": "Maghrib prayer totals 5 rak'ahs: 3 fard + 2 sunnah."
+      }
+    },
+    {
+      "id": "xufton",
+      "name": {
+        "uz": "Xufton",
+        "ru": "Иша",
+        "en": "Isha"
+      },
+      "time": {
+        "uz": "Shafaq yo'qolgandan keyin, tungi vaqt",
+        "ru": "После исчезновения сумерек, ночное время",
+        "en": "After twilight disappears, at night"
+      },
+      "rows": [
+        {
+          "count": 4,
+          "type": "sunnat",
+          "title": {
+            "uz": "4 rakat sunnat",
+            "ru": "4 ракаата сунна",
+            "en": "4 rak'ahs sunnah"
+          },
+          "desc": {
+            "uz": "Farzdan oldin o'qiladi (g'ayri muakkad).",
+            "ru": "Читается перед фардом (неподтверждённая сунна).",
+            "en": "Performed before the fard (a non-emphasized sunnah)."
+          }
+        },
+        {
+          "count": 4,
+          "type": "farz",
+          "title": {
+            "uz": "4 rakat farz",
+            "ru": "4 ракаата фард",
+            "en": "4 rak'ahs fard"
+          },
+          "desc": {
+            "uz": "Xufton namozining farzi.",
+            "ru": "Обязательная часть намаза Иша.",
+            "en": "The obligatory part of the Isha prayer."
+          }
+        },
+        {
+          "count": 2,
+          "type": "sunnat",
+          "title": {
+            "uz": "2 rakat sunnat",
+            "ru": "2 ракаата сунна",
+            "en": "2 rak'ahs sunnah"
+          },
+          "desc": {
+            "uz": "Farzdan keyin o'qiladigan muakkad sunnat.",
+            "ru": "Подтверждённая сунна после фарда.",
+            "en": "An emphasized sunnah after the fard."
+          }
+        },
+        {
+          "count": 3,
+          "type": "vitr",
+          "title": {
+            "uz": "3 rakat vitr",
+            "ru": "3 ракаата витр",
+            "en": "3 rak'ahs witr"
+          },
+          "desc": {
+            "uz": "Vojib hisoblanadi, alohida bir namoz sifatida o'qiladi.",
+            "ru": "Считается ваджибом, читается как отдельный намаз.",
+            "en": "Considered wajib (necessary); performed as a separate prayer."
+          }
+        }
+      ],
+      "note": {
+        "uz": "Xufton namozi jami 13 rakat: 4 sunnat + 4 farz + 2 sunnat + 3 vitr.",
+        "ru": "Всего в намазе Иша 13 ракаатов: 4 сунна + 4 фард + 2 сунна + 3 витр.",
+        "en": "Isha prayer totals 13 rak'ahs: 4 sunnah + 4 fard + 2 sunnah + 3 witr."
+      }
+    }
+  ],
+  "wuduStepsData": [
+    {
+      "icon": "niyat",
+      "uz": [
+        "Niyat qilish",
+        "Dil bilan tahorat olishga niyat qilinadi, so'zga chiqarish shart emas."
+      ],
+      "ru": [
+        "Намерение (ният)",
+        "В сердце выражается намерение совершить омовение, произносить вслух не обязательно."
+      ],
+      "en": [
+        "Make the intention",
+        "The intention to perform wudu is made in the heart; saying it aloud is not required."
+      ]
+    },
+    {
+      "icon": "bismillah",
+      "uz": [
+        "Bismillah aytish",
+        "\"Bismillahir Rahmanir Rahim\" deyiladi."
+      ],
+      "ru": [
+        "Произнести «Бисмилля»",
+        "Произносится «Бисмилляхир Рахманир Рахим»."
+      ],
+      "en": [
+        "Say Bismillah",
+        "\"Bismillahir Rahmanir Rahim\" is said."
+      ]
+    },
+    {
+      "icon": "hands",
+      "uz": [
+        "Qo'llarni yuvish",
+        "Ikkala qo'l bilaklargacha 3 marta yuviladi, barmoqlar orasi xilollanadi."
+      ],
+      "ru": [
+        "Мытьё рук",
+        "Обе руки моются до запястий 3 раза, промываются промежутки между пальцами."
+      ],
+      "en": [
+        "Wash the hands",
+        "Both hands are washed up to the wrists 3 times, with water passed between the fingers."
+      ]
+    },
+    {
+      "icon": "mouth",
+      "uz": [
+        "Og'izni chayish",
+        "O'ng qo'l bilan suv olib, og'izga 3 marta suv olib chayqaladi (madmada)."
+      ],
+      "ru": [
+        "Полоскание рта",
+        "Правой рукой набирается вода и рот полощется 3 раза."
+      ],
+      "en": [
+        "Rinse the mouth",
+        "Water is taken with the right hand and the mouth is rinsed 3 times."
+      ]
+    },
+    {
+      "icon": "nose",
+      "uz": [
+        "Burunga suv tortish",
+        "Burunga 3 marta suv tortiladi va chap qo'l bilan tozalanadi (istinshoq)."
+      ],
+      "ru": [
+        "Промывание носа",
+        "Вода втягивается в нос 3 раза и очищается левой рукой."
+      ],
+      "en": [
+        "Rinse the nose",
+        "Water is sniffed into the nose 3 times and cleaned out with the left hand."
+      ]
+    },
+    {
+      "icon": "face",
+      "uz": [
+        "Yuzni yuvish",
+        "Peshona sochi tushgan joydan iyakgacha, quloqdan quloqqacha 3 marta yuviladi."
+      ],
+      "ru": [
+        "Мытьё лица",
+        "От линии волос до подбородка, от уха до уха — моется 3 раза."
+      ],
+      "en": [
+        "Wash the face",
+        "From the hairline to the chin, ear to ear — washed 3 times."
+      ]
+    },
+    {
+      "icon": "arm",
+      "uz": [
+        "Qo'llarni tirsakkacha yuvish",
+        "Avval o'ng, so'ng chap qo'l tirsakkacha 3 martadan yuviladi."
+      ],
+      "ru": [
+        "Мытьё рук до локтей",
+        "Сначала правая, затем левая рука моются до локтей по 3 раза."
+      ],
+      "en": [
+        "Wash the arms to the elbows",
+        "First the right, then the left arm is washed to the elbow, 3 times each."
+      ]
+    },
+    {
+      "icon": "head",
+      "uz": [
+        "Boshga masih tortish",
+        "Ho'l qo'l bilan boshning old qismidan orqasiga va yana oldinga bir marta masih tortiladi."
+      ],
+      "ru": [
+        "Протирание головы",
+        "Мокрыми руками один раз проводится от передней части головы назад и обратно."
+      ],
+      "en": [
+        "Wipe the head",
+        "With wet hands, wipe once from the front of the head to the back and forward again."
+      ]
+    },
+    {
+      "icon": "ear",
+      "uz": [
+        "Quloqlarni masih qilish",
+        "Ko'rsatkich barmoqlar bilan quloq ichi, bosh barmoqlar bilan quloq orqasi masih qilinadi."
+      ],
+      "ru": [
+        "Протирание ушей",
+        "Указательными пальцами протирается внутренняя часть ушей, большими — задняя."
+      ],
+      "en": [
+        "Wipe the ears",
+        "The index fingers wipe the inside of the ears, the thumbs wipe behind them."
+      ]
+    },
+    {
+      "icon": "feet",
+      "uz": [
+        "Oyoqlarni yuvish",
+        "Avval o'ng, so'ng chap oyoq to'piqlargacha 3 martadan yuviladi, barmoqlar orasi xilollanadi."
+      ],
+      "ru": [
+        "Мытьё ног",
+        "Сначала правая, затем левая нога моются до щиколоток по 3 раза, промываются промежутки между пальцами."
+      ],
+      "en": [
+        "Wash the feet",
+        "First the right, then the left foot is washed to the ankles, 3 times each, passing water between the toes."
+      ]
+    },
+    {
+      "icon": "dua",
+      "uz": [
+        "Duo bilan yakunlash",
+        "Shahodat kalimasi va tahorat duosi o'qib yakunlanadi."
+      ],
+      "ru": [
+        "Завершение с дуа",
+        "Завершается произнесением свидетельства веры (шахада) и дуа после омовения."
+      ],
+      "en": [
+        "Conclude with a dua",
+        "Wudu is concluded by reciting the shahada and the dua after ablution."
+      ]
+    }
+  ],
+  "prayerStepsData": [
+    {
+      "pose": "qiyom",
+      "uz": [
+        "Niyat qilish",
+        "Qaysi namoz — farz, sunnat yoki nafl ekanini dilda niyat qilinadi."
+      ],
+      "ru": [
+        "Намерение (ният)",
+        "В сердце определяется, какой это намаз — фард, сунна или нафль."
+      ],
+      "en": [
+        "Make the intention",
+        "In the heart, one determines which prayer it is — fard, sunnah, or nafl."
+      ]
+    },
+    {
+      "pose": "takbir",
+      "uz": [
+        "Takbiri tahrima",
+        "Qo'llar quloq yoki yelka barobarigacha ko'tarilib, \"Allohu akbar\" deyiladi va namoz boshlanadi."
+      ],
+      "ru": [
+        "Такбир ифтитах",
+        "Руки поднимаются до уровня ушей или плеч, произносится «Аллаху акбар», и намаз начинается."
+      ],
+      "en": [
+        "Opening takbir",
+        "The hands are raised to the level of the ears or shoulders, \"Allahu Akbar\" is said, and the prayer begins."
+      ],
+      "femaleNote": {
+        "uz": "Ayollar qo'llarini yelka barobariga ko'taradi (erkaklar kabi quloqqacha emas).",
+        "ru": "Женщины поднимают руки до уровня плеч (а не до ушей, как мужчины).",
+        "en": "Women raise their hands to shoulder level (not to the ears, as men do)."
+      }
+    },
+    {
+      "pose": "qiyom",
+      "uz": [
+        "Qiyom",
+        "Subhanaka duosi, \"A'uzu-Bismillah\", so'ng Fotiha surasi va unga qo'shimcha bir sura yoki oyatlar o'qiladi."
+      ],
+      "ru": [
+        "Кыям (стояние)",
+        "Читается дуа Субханака, «А'узу-Бисмилля», затем сура Аль-Фатиха и дополнительная сура или аяты."
+      ],
+      "en": [
+        "Qiyam (standing)",
+        "The Subhanaka dua, \"A'udhu-Bismillah\", then Surah Al-Fatiha and an additional surah or verses are recited."
+      ],
+      "femaleNote": {
+        "uz": "Ayollar qo'llarini ko'krak ustiga qo'yadi (erkaklar kindik ostiga qo'yishi tavsiya etiladi).",
+        "ru": "Женщины кладут руки на грудь (мужчинам рекомендуется класть их ниже пупка).",
+        "en": "Women place their hands on the chest (men are advised to place them below the navel)."
+      }
+    },
+    {
+      "pose": "ruku",
+      "uz": [
+        "Ruku'",
+        "\"Allohu akbar\" deb egilinadi, qo'llar tizzaga qo'yiladi, \"Subhana rabbiyal azim\" 3 marta aytiladi."
+      ],
+      "ru": [
+        "Руку (поясной поклон)",
+        "Со словами «Аллаху акбар» совершается поклон, руки кладутся на колени, 3 раза произносится «Субхана раббияль-азым»."
+      ],
+      "en": [
+        "Ruku (bowing)",
+        "Saying \"Allahu Akbar\", one bows, placing the hands on the knees, and says \"Subhana Rabbiyal Adhim\" 3 times."
+      ],
+      "femaleNote": {
+        "uz": "Ayollar unchalik chuqur egilmaydi va tirsaklarini yon tomonga keng yozmaydi, tanaga yaqinroq tutadi.",
+        "ru": "Женщины наклоняются не так глубоко и не разводят локти широко в стороны, держа их ближе к телу.",
+        "en": "Women do not bow as deeply and keep their elbows close to the body rather than spread wide."
+      }
+    },
+    {
+      "pose": "qiyomgaqaytish",
+      "uz": [
+        "Qiyom",
+        "Rukudan tik turilib, \"Sami' Allohu liman hamidah — Rabbana lakal hamd\" deyiladi."
+      ],
+      "ru": [
+        "Кыям (возврат)",
+        "Выпрямляясь после руку, произносится «Сами Аллаху лиман хамидах — Раббана лякаль хамд»."
+      ],
+      "en": [
+        "Qiyam (rising)",
+        "Standing back up from ruku, one says \"Sami Allahu liman hamidah — Rabbana lakal hamd\"."
+      ]
+    },
+    {
+      "pose": "birinchisajda",
+      "uz": [
+        "Sajda",
+        "\"Allohu akbar\" deb sajdaga boriladi, \"Subhana rabbiyal a'la\" 3 marta aytiladi."
+      ],
+      "ru": [
+        "Суджуд",
+        "Со словами «Аллаху акбар» совершается земной поклон, 3 раза произносится «Субхана раббияль-а'ля»."
+      ],
+      "en": [
+        "Prostration",
+        "Saying \"Allahu Akbar\", one prostrates and says \"Subhana Rabbiyal A'la\" 3 times."
+      ],
+      "femaleNote": {
+        "uz": "Ayollar tanasini yerga yaqinroq va yig'iqroq tutadi, tirsaklarini yerga tekkizib, biqinlarini bir-biriga yaqinlashtiradi.",
+        "ru": "Женщины держат тело более компактно и ближе к земле, прижимая локти к полу и сближая бока.",
+        "en": "Women keep the body more compact and close to the ground, resting the elbows on the floor and keeping the sides drawn in."
+      }
+    },
+    {
+      "pose": "sajda",
+      "uz": [
+        "Sajda",
+        "Qisqa o'tirishdan so'ng yana \"Allohu akbar\" deb sajdaga boriladi, \"Subhana rabbiyal a'la\" 3 marta aytiladi. Shu bilan birinchi rakat tugaydi."
+      ],
+      "ru": [
+        "Суджуд",
+        "После краткого сидения снова со словами «Аллаху акбар» совершается земной поклон, 3 раза произносится «Субхана раббияль-а'ля». На этом первый ракаат завершается."
+      ],
+      "en": [
+        "Prostration",
+        "After a brief sitting, one again says \"Allahu Akbar\" and prostrates, saying \"Subhana Rabbiyal A'la\" 3 times. This completes the first rak'ah."
+      ]
+    },
+    {
+      "pose": "tashahhud",
+      "uz": [
+        "Jalsa",
+        "Ikkinchi sajdadan so'ng, keyingi rakatga turishdan oldin qisqagina o'tirib olinadi."
+      ],
+      "ru": [
+        "Джальса (краткое сидение)",
+        "После второго суджуда, перед вставанием для следующего ракаата, ненадолго садятся."
+      ],
+      "en": [
+        "Jalsa (brief sitting)",
+        "After the second prostration, one sits briefly before standing up for the next rak'ah."
+      ]
+    },
+    {
+      "pose": "birinchisajda",
+      "uz": [
+        "Sajda",
+        "Ikkinchi rakatda ham xuddi birinchisiga o'xshab, \"Allohu akbar\" deb sajdaga boriladi."
+      ],
+      "ru": [
+        "Суджуд",
+        "Во втором ракаате, как и в первом, со словами «Аллаху акбар» совершается земной поклон."
+      ],
+      "en": [
+        "Prostration",
+        "In the second rak'ah, just as in the first, one prostrates saying \"Allahu Akbar\"."
+      ]
+    },
+    {
+      "pose": "qiyom",
+      "uz": [
+        "Qiyom",
+        "Ikkinchi rakatning qiyomida Fotiha surasi va yana bir sura yoki oyatlar o'qiladi."
+      ],
+      "ru": [
+        "Кыям",
+        "В кыяме второго ракаата читается сура Аль-Фатиха и ещё одна сура или аяты."
+      ],
+      "en": [
+        "Qiyam",
+        "In the qiyam of the second rak'ah, Surah Al-Fatiha and another surah or verses are recited."
+      ]
+    },
+    {
+      "pose": "qiyom",
+      "uz": [
+        "Ikkinchi rakat",
+        "Namozning ikkinchi rakati ham birinchisi kabi qiyom, ruku' va ikki sajda bilan to'liq bajariladi."
+      ],
+      "ru": [
+        "Второй ракаат",
+        "Второй ракаат намаза так же полностью совершается с кыямом, руку и двумя суджудами, как и первый."
+      ],
+      "en": [
+        "Second rak'ah",
+        "The second rak'ah of the prayer is completed in full — with qiyam, ruku, and two prostrations — just like the first."
+      ]
+    },
+    {
+      "pose": "tashahhud",
+      "uz": [
+        "Qa'da",
+        "Oxirgi o'tirishda \"Attahiyyatu\" va Salovot o'qiladi, so'ngra duo qilinib, o'ngga va chapga salom berib namoz yakunlanadi."
+      ],
+      "ru": [
+        "Каада (последнее сидение)",
+        "В последнем сидении читаются «Аттахияту» и салават, затем дуа, после чего намаз завершается приветствием направо и налево."
+      ],
+      "en": [
+        "Qa'dah (final sitting)",
+        "In the final sitting, \"Attahiyyatu\" and the Salawat are recited, followed by a dua, after which the prayer concludes with the salam to the right and left."
+      ],
+      "femaleNote": {
+        "uz": "Ayollar o'tirganda oyoqlarini o'ng tomonga chiqarib, yerga yaqinroq va yig'iq holda o'tiradi.",
+        "ru": "Женщины сидят, выводя ноги в правую сторону, более компактно и близко к земле.",
+        "en": "Women sit with both feet drawn out to the right side, in a more compact and low position."
+      }
+    }
+  ],
+  "guslData": [
+    {
+      "head": {
+        "uz": "Qachon g'usl qilish farz bo'ladi?",
+        "ru": "Когда гусль становится обязательным?",
+        "en": "When does ghusl become obligatory?"
+      },
+      "type": "ul",
+      "items": [
+        {
+          "uz": "Jinsiy aloqadan keyin (ikkala tomon uchun ham)",
+          "ru": "После полового акта (для обеих сторон)",
+          "en": "After sexual intercourse (for both parties)"
+        },
+        {
+          "uz": "Ehtilomdan (tush ko'rib meniy chiqishi) keyin",
+          "ru": "После поллюции (выделения во сне)",
+          "en": "After a wet dream (nocturnal emission)"
+        },
+        {
+          "uz": "Hayz (oylik) va nifos (tug'ruqdan keyingi qon) tugagandan keyin",
+          "ru": "После окончания хайда (менструации) и нифаса (послеродового кровотечения)",
+          "en": "After menstruation (hayd) and post-natal bleeding (nifas) end"
+        },
+        {
+          "uz": "Islomga kirgan kishi uchun",
+          "ru": "Для человека, принявшего ислам",
+          "en": "For a person who has newly accepted Islam"
+        }
+      ]
+    },
+    {
+      "head": {
+        "uz": "G'usl qilish tartibi",
+        "ru": "Порядок совершения гусля",
+        "en": "How to perform ghusl"
+      },
+      "type": "ol",
+      "items": [
+        {
+          "uz": "Niyat qilish va \"Bismillah\" aytish",
+          "ru": "Намерение и произнесение «Бисмилля»",
+          "en": "Make the intention and say \"Bismillah\""
+        },
+        {
+          "uz": "Ikkala qo'lni bilaklargacha yuvish",
+          "ru": "Мытьё обеих рук до запястий",
+          "en": "Wash both hands up to the wrists"
+        },
+        {
+          "uz": "Avrat joyni va tanadagi najosatni yuvish",
+          "ru": "Мытьё интимных мест и очищение тела от нечистот",
+          "en": "Wash the private parts and remove any impurity from the body"
+        },
+        {
+          "uz": "Oddiy tahorat olish (oyoqlarni keyinga qoldirish mumkin)",
+          "ru": "Совершение обычного омовения (мытьё ног можно отложить)",
+          "en": "Perform a regular wudu (washing the feet may be left for later)"
+        },
+        {
+          "uz": "Boshga uch marta suv quyib, sochning tagigacha yetkazish",
+          "ru": "Трижды облить голову водой так, чтобы она достигла корней волос",
+          "en": "Pour water over the head three times, reaching the roots of the hair"
+        },
+        {
+          "uz": "Avval o'ng, so'ng chap yelkaga suv quyib, butun tanani yuvish",
+          "ru": "Облить сначала правое, затем левое плечо, вымыв всё тело",
+          "en": "Pour water over the right shoulder, then the left, washing the whole body"
+        },
+        {
+          "uz": "Oxirida oyoqlarni yuvish (agar tahoratda qoldirilgan bo'lsa)",
+          "ru": "В конце вымыть ноги (если это было отложено при омовении)",
+          "en": "Finally wash the feet (if left for later during wudu)"
+        }
+      ]
+    },
+    {
+      "head": {
+        "uz": "Tayammum — suv bo'lmaganda",
+        "ru": "Таяммум — при отсутствии воды",
+        "en": "Tayammum — when water is unavailable"
+      },
+      "type": "ol",
+      "intro": {
+        "uz": "Suv topilmasa, suv zararli bo'lsa yoki ishlatishga imkon bo'lmasa, tuproq (yoki toza yer yuzasi) bilan tayammum qilinadi:",
+        "ru": "Если вода не найдена, вредна для здоровья или её невозможно использовать, совершается таяммум чистой землёй (или чистой поверхностью земли):",
+        "en": "If water cannot be found, is harmful to use, or is otherwise unavailable, tayammum is performed with clean soil (or a clean earthen surface):"
+      },
+      "items": [
+        {
+          "uz": "Niyat qilish",
+          "ru": "Намерение",
+          "en": "Make the intention"
+        },
+        {
+          "uz": "Ikkala qo'l kaftini toza tuproq yoki devorga bir marta urib, ortiqcha changni qoqib tashlash",
+          "ru": "Один раз ударить ладонями обеих рук по чистой земле или стене, стряхнуть лишнюю пыль",
+          "en": "Strike both palms once on clean soil or a wall, then shake off the excess dust"
+        },
+        {
+          "uz": "Yuzni bir marta shu qo'llar bilan artish",
+          "ru": "Один раз протереть этими руками лицо",
+          "en": "Wipe the face once with these hands"
+        },
+        {
+          "uz": "Qo'llarni yana urib, o'ng qo'lni chap kaft bilan, so'ng chap qo'lni o'ng kaft bilan tirsakkacha artish",
+          "ru": "Снова ударить руками, затем протереть правую руку левой ладонью, а левую — правой, до локтей",
+          "en": "Strike the hands again, then wipe the right arm with the left palm, and the left arm with the right palm, up to the elbows"
+        }
+      ],
+      "note": {
+        "uz": "Tayammum suv topilgach yoki uzr tugagach o'z-o'zidan buziladi, tahorat qilish lozim bo'ladi.",
+        "ru": "Таяммум автоматически аннулируется, когда находится вода или заканчивается уважительная причина — тогда необходимо совершить омовение.",
+        "en": "Tayammum is automatically nullified once water becomes available or the excuse ends — wudu must then be performed."
+      }
+    }
+  ],
+  "qazoData": [
+    {
+      "uz": [
+        "Qazo qilish farz.",
+        "Vaqtida o'qilmagan farz namoz gunohkorlik hissasi bilan bo'lsa ham, keyin qazo qilib o'qilishi shart."
+      ],
+      "ru": [
+        "Восполнение обязательно.",
+        "Даже если пропуск намаза был грехом, пропущенный фард-намаз обязательно нужно восполнить позже."
+      ],
+      "en": [
+        "Making it up is obligatory.",
+        "Even though missing a prayer involves sin, the missed obligatory prayer must still be made up later."
+      ]
+    },
+    {
+      "uz": [
+        "Niyat qanday qilinadi?",
+        "\"Bugungi (yoki o'sha kungi) qazo bo'lgan bomdod/peshin/... namozini o'qishga niyat qildim\" deb niyat qilinadi."
+      ],
+      "ru": [
+        "Как делается намерение?",
+        "Делается намерение: «Я намереваюсь восполнить пропущенный намаз Фаджр/Зухр/... того дня»."
+      ],
+      "en": [
+        "How is the intention made?",
+        "One intends: \"I intend to make up the missed Fajr/Dhuhr/... prayer of that day\"."
+      ]
+    },
+    {
+      "uz": [
+        "Tartib bir xil.",
+        "Qazo namoz ham xuddi o'z vaqtidagi kabi rakat va tartib bilan o'qiladi, faqat sunnatlar odatda qazo qilinmaydi (bomdodning sunnati bundan mustasno bo'lishi mumkin)."
+      ],
+      "ru": [
+        "Порядок тот же.",
+        "Восполняемый намаз читается с тем же числом ракаатов и в том же порядке, что и вовремя, только сунны обычно не восполняются (кроме сунны Фаджра)."
+      ],
+      "en": [
+        "The structure is the same.",
+        "A missed prayer is made up with the same number of rak'ahs and structure as on time; sunnahs are usually not made up (the Fajr sunnah may be an exception)."
+      ]
+    },
+    {
+      "uz": [
+        "Ketma-ketlik (tartib).",
+        "Imkon qadar qazo namozlar chiqish tartibida o'qilishi afzal, lekin ko'p qazo to'planib qolgan bo'lsa, bu shart emas."
+      ],
+      "ru": [
+        "Последовательность.",
+        "Желательно восполнять пропущенные намазы в том порядке, в котором они были пропущены, но при большом их количестве это не обязательно."
+      ],
+      "en": [
+        "Sequence.",
+        "It is preferable to make up missed prayers in the order they were missed, but if many have accumulated, this is not required."
+      ]
+    },
+    {
+      "uz": [
+        "Kechiktirmaslik.",
+        "Sababsiz kechiktirish gunoh hisoblanadi, shuning uchun imkon topilgan zahoti qazo o'qilishi tavsiya etiladi."
+      ],
+      "ru": [
+        "Не откладывать.",
+        "Откладывание без уважительной причины считается грехом, поэтому рекомендуется восполнять при первой возможности."
+      ],
+      "en": [
+        "Do not delay.",
+        "Delaying without a valid reason is considered sinful, so it is recommended to make up the prayer as soon as possible."
+      ]
+    }
+  ],
+  "breakBadData": [
+    {
+      "uz": "Ataylab gapirish yoki boshqa odamga gap qotish",
+      "ru": "Намеренно заговорить или обратиться к кому-либо",
+      "en": "Deliberately speaking or addressing another person"
+    },
+    {
+      "uz": "Ovoz chiqarib kulish (tabassum emas)",
+      "ru": "Громкий смех (не улыбка)",
+      "en": "Laughing out loud (not merely smiling)"
+    },
+    {
+      "uz": "Ataylab yoki og'ir tahoratni buzadigan holat yuz berishi (masalan, mudrab uxlab qolib gapirib yuborish)",
+      "ru": "Намеренное нарушение омовения или сильное его нарушение (например, заговорить, задремав)",
+      "en": "Intentionally or seriously invalidating one's wudu (e.g. speaking while dozing off)"
+    },
+    {
+      "uz": "Avratning ochilib qolishi (agar tezda yopilmasa)",
+      "ru": "Обнажение аурата (если не закрыть его быстро)",
+      "en": "Exposure of the awrah (if not covered quickly)"
+    },
+    {
+      "uz": "Ovqat yoki suyuqlik yutish",
+      "ru": "Проглатывание еды или жидкости",
+      "en": "Swallowing food or liquid"
+    },
+    {
+      "uz": "Qiblani ataylab, katta burchakka orqa qilib burilish",
+      "ru": "Намеренный поворот спиной к кибле на большой угол",
+      "en": "Deliberately turning one's back significantly away from the qibla"
+    },
+    {
+      "uz": "Qur'ondan boshqa kitob yoki telefon ekraniga qarab o'qish",
+      "ru": "Чтение с другой книги или экрана телефона (не по памяти/Корану)",
+      "en": "Reading from a book other than the Qur'an or from a phone screen"
+    },
+    {
+      "uz": "Namoz o'qiyotgan joyni ataylab tark etib, uzoqlashish",
+      "ru": "Намеренный уход с места намаза",
+      "en": "Deliberately leaving the place of prayer"
+    }
+  ],
+  "breakOkData": [
+    {
+      "uz": "Yo'tal tutib qolishi",
+      "ru": "Невольный кашель",
+      "en": "Involuntary coughing"
+    },
+    {
+      "uz": "Beixtiyor aksa urish",
+      "ru": "Невольное чихание",
+      "en": "Involuntary sneezing"
+    },
+    {
+      "uz": "Ichkarida (ovozsiz) kekirish",
+      "ru": "Беззвучная отрыжка",
+      "en": "A silent, inward burp"
+    },
+    {
+      "uz": "Ko'zni yoki qo'lni ozgina harakatlantirish",
+      "ru": "Небольшое движение глазами или рукой",
+      "en": "A slight movement of the eyes or hand"
+    },
+    {
+      "uz": "Yig'lash (Allohdan qo'rqib yoki ta'sirlanib)",
+      "ru": "Плач (от страха перед Аллахом или волнения)",
+      "en": "Weeping (out of fear of Allah or being moved)"
+    }
+  ],
+  "lugatData": [
+    {
+      "uz": [
+        "Tahorat",
+        "Namoz o'qishdan oldin belgilangan a'zolarni yuvish orqali olinadigan tozalik."
+      ],
+      "ru": [
+        "Тахарат (омовение)",
+        "Чистота, достигаемая мытьём определённых частей тела перед намазом."
+      ],
+      "en": [
+        "Wudu (ablution)",
+        "The state of purity achieved by washing specific body parts before prayer."
+      ]
+    },
+    {
+      "uz": [
+        "Farz",
+        "Alloh tomonidan qat'iy buyurilgan, bajarilishi shart bo'lgan amal."
+      ],
+      "ru": [
+        "Фард",
+        "Строго предписанное Аллахом обязательное деяние."
+      ],
+      "en": [
+        "Fard",
+        "An act strictly commanded by Allah, obligatory to perform."
+      ]
+    },
+    {
+      "uz": [
+        "Sunnat",
+        "Payg'ambarimiz doimiy bajargan, mustahab hisoblangan amal."
+      ],
+      "ru": [
+        "Сунна",
+        "Деяние, которое постоянно совершал Пророк, считается желательным."
+      ],
+      "en": [
+        "Sunnah",
+        "An act consistently performed by the Prophet, considered recommended."
+      ]
+    },
+    {
+      "uz": [
+        "Vojib",
+        "Farzga yaqin, lekin farz darajasida bo'lmagan majburiy amal (masalan, vitr namozi)."
+      ],
+      "ru": [
+        "Ваджиб",
+        "Обязательное деяние, близкое к фарду, но не имеющее его статуса (например, намаз витр)."
+      ],
+      "en": [
+        "Wajib",
+        "A necessary act close to fard in status but not quite equal to it (e.g. the witr prayer)."
+      ]
+    },
+    {
+      "uz": [
+        "Rakat",
+        "Namozning bir bosqichi: qiyom, ruku va ikki sajdadan iborat qism."
+      ],
+      "ru": [
+        "Ракаат",
+        "Единица намаза, включающая кыям, руку и два суджуда."
+      ],
+      "en": [
+        "Rak'ah",
+        "A unit of prayer consisting of standing, bowing, and two prostrations."
+      ]
+    },
+    {
+      "uz": [
+        "Qiyom",
+        "Namozda tik turish holati."
+      ],
+      "ru": [
+        "Кыям",
+        "Положение стояния в намазе."
+      ],
+      "en": [
+        "Qiyam",
+        "The standing position in prayer."
+      ]
+    },
+    {
+      "uz": [
+        "Ruku",
+        "Namozda egilib, qo'llarni tizzaga qo'yish holati."
+      ],
+      "ru": [
+        "Руку",
+        "Поясной поклон в намазе, с руками на коленях."
+      ],
+      "en": [
+        "Ruku",
+        "The bowing position in prayer, with hands on the knees."
+      ]
+    },
+    {
+      "uz": [
+        "Sajda",
+        "Peshona, burun, ikki qo'l, ikki tizza va ikki oyoq panjasi bilan yerga tegib bosh urish holati."
+      ],
+      "ru": [
+        "Суджуд",
+        "Земной поклон, при котором лоб, нос, руки, колени и ступни касаются земли."
+      ],
+      "en": [
+        "Sujud (prostration)",
+        "The position where the forehead, nose, hands, knees, and feet touch the ground."
+      ]
+    },
+    {
+      "uz": [
+        "Qibla",
+        "Namoz o'qishda yuz burilishi kerak bo'lgan tomon — Makkadagi Ka'ba."
+      ],
+      "ru": [
+        "Кибла",
+        "Направление, к которому обращаются в намазе — Кааба в Мекке."
+      ],
+      "en": [
+        "Qibla",
+        "The direction faced in prayer — the Kaaba in Makkah."
+      ]
+    },
+    {
+      "uz": [
+        "Azon",
+        "Namoz vaqti kirganini bildiruvchi chaqiriq."
+      ],
+      "ru": [
+        "Азан",
+        "Призыв, извещающий о наступлении времени намаза."
+      ],
+      "en": [
+        "Adhan",
+        "The call announcing that the prayer time has begun."
+      ]
+    },
+    {
+      "uz": [
+        "Iqomat",
+        "Namoz boshlanishidan oldin jamoatga aytiladigan qisqa chaqiriq."
+      ],
+      "ru": [
+        "Икамат",
+        "Краткий призыв перед началом намаза в джамаате."
+      ],
+      "en": [
+        "Iqamah",
+        "A brief call given right before the congregational prayer begins."
+      ]
+    },
+    {
+      "uz": [
+        "Tashahhud",
+        "Namozda o'tirib o'qiladigan 'Attahiyyatu' duosi."
+      ],
+      "ru": [
+        "Ташаххуд",
+        "Дуа «Аттахияту», читаемая сидя в намазе."
+      ],
+      "en": [
+        "Tashahhud",
+        "The 'Attahiyyatu' recitation said while sitting in prayer."
+      ]
+    },
+    {
+      "uz": [
+        "Salom",
+        "Namozni yakunlash uchun o'ngga va chapga yuz burib aytiladigan 'Assalomu alaykum'."
+      ],
+      "ru": [
+        "Салам",
+        "«Ассаляму алейкум», произносимое с поворотом направо и налево для завершения намаза."
+      ],
+      "en": [
+        "Salam",
+        "'Assalamu alaykum' said while turning right and left to conclude the prayer."
+      ]
+    },
+    {
+      "uz": [
+        "Vitr",
+        "Xufton namozidan keyin o'qiladigan, vojib hisoblangan 3 rakatli namoz."
+      ],
+      "ru": [
+        "Витр",
+        "Намаз из 3 ракаатов, читаемый после Иша, считается ваджибом."
+      ],
+      "en": [
+        "Witr",
+        "A 3 rak'ah prayer performed after Isha, considered wajib."
+      ]
+    },
+    {
+      "uz": [
+        "Mazhab",
+        "Islom huquqiy-diniy maktabi (masalan, Hanafiy, Shofi'iy)."
+      ],
+      "ru": [
+        "Мазхаб",
+        "Исламская религиозно-правовая школа (например, Ханафи, Шафии)."
+      ],
+      "en": [
+        "Madhhab",
+        "An Islamic school of religious jurisprudence (e.g. Hanafi, Shafi'i)."
+      ]
+    }
+  ],
+  "farzGroups": [
+    {
+      "title": {
+        "uz": "Islomda 5 farz",
+        "ru": "5 столпов Ислама",
+        "en": "5 pillars of Islam"
+      },
+      "items": {
+        "uz": [
+          "Iymon",
+          "Namoz",
+          "Ro'za",
+          "Zakot",
+          "Haj"
+        ],
+        "ru": [
+          "Вера (иман)",
+          "Намаз",
+          "Пост",
+          "Закят",
+          "Хадж"
+        ],
+        "en": [
+          "Faith (iman)",
+          "Prayer",
+          "Fasting",
+          "Zakat",
+          "Hajj"
+        ]
+      }
+    },
+    {
+      "title": {
+        "uz": "Iymonda 7 farz",
+        "ru": "7 столпов веры",
+        "en": "7 pillars of faith"
+      },
+      "items": {
+        "uz": [
+          "Allohga ishonish",
+          "Farishtalarga ishonish",
+          "Allohning kitoblariga ishonish",
+          "Payg'ambarlarga ishonish",
+          "Oxirat kuniga ishonish",
+          "Yaxshilik-yomonlik Allohdan ekaniga ishonish",
+          "O'limdan keyin qayta tirilishga ishonish"
+        ],
+        "ru": [
+          "Вера в Аллаха",
+          "Вера в ангелов",
+          "Вера в Писания Аллаха",
+          "Вера в пророков",
+          "Вера в Судный день",
+          "Вера в предопределение (добро и зло от Аллаха)",
+          "Вера в воскрешение после смерти"
+        ],
+        "en": [
+          "Belief in Allah",
+          "Belief in the angels",
+          "Belief in Allah's revealed books",
+          "Belief in the prophets",
+          "Belief in the Day of Judgment",
+          "Belief that good and bad come from Allah",
+          "Belief in resurrection after death"
+        ]
+      }
+    },
+    {
+      "title": {
+        "uz": "Namozda 12 farz — tashqarisidagi 6 ta (shart)",
+        "ru": "12 условий намаза — 6 внешних (условия)",
+        "en": "12 conditions of prayer — 6 external (prerequisites)"
+      },
+      "items": {
+        "uz": [
+          "Tahorat yoki g'usl bilan pok bo'lish",
+          "Badan, kiyim, joy najosatdan toza bo'lishi",
+          "Avratning yopiq bo'lishi",
+          "Qiblaga yuzlanish",
+          "Vaqtida o'qish",
+          "Niyat qilish"
+        ],
+        "ru": [
+          "Быть в состоянии чистоты (омовение или гусль)",
+          "Чистота тела, одежды и места от нечистот",
+          "Закрытость аурата",
+          "Обращение к кибле",
+          "Совершение в назначенное время",
+          "Намерение"
+        ],
+        "en": [
+          "Being in a state of purity (wudu or ghusl)",
+          "Body, clothing, and place free of impurity",
+          "Covering the awrah",
+          "Facing the qibla",
+          "Performing it within its time",
+          "Making the intention"
+        ]
+      }
+    },
+    {
+      "title": {
+        "uz": "Namozda 12 farz — ichidagi 6 ta (rukn)",
+        "ru": "12 условий намаза — 6 внутренних (столпы)",
+        "en": "12 conditions of prayer — 6 internal (pillars)"
+      },
+      "items": {
+        "uz": [
+          "Iftitoh takbiri",
+          "Qiyom (tik turish)",
+          "Qiroat (Qur'on o'qish)",
+          "Ruku'",
+          "Sajda",
+          "Oxirgi o'tirish (qa'da)"
+        ],
+        "ru": [
+          "Такбир ифтитах",
+          "Кыям (стояние)",
+          "Кираат (чтение Корана)",
+          "Руку",
+          "Суджуд",
+          "Последнее сидение (када)"
+        ],
+        "en": [
+          "The opening takbir",
+          "Qiyam (standing)",
+          "Qira'ah (reciting the Qur'an)",
+          "Ruku",
+          "Sujud",
+          "The final sitting (qa'dah)"
+        ]
+      }
+    },
+    {
+      "title": {
+        "uz": "Tahoratda 4 farz",
+        "ru": "4 обязательных элемента омовения",
+        "en": "4 obligatory elements of wudu"
+      },
+      "items": {
+        "uz": [
+          "Yuzni yuvish",
+          "Qo'llarni tirsaklari bilan yuvish",
+          "Boshning to'rtdan biriga masih tortish",
+          "Oyoqlarni to'piqlari bilan yuvish"
+        ],
+        "ru": [
+          "Мытьё лица",
+          "Мытьё рук вместе с локтями",
+          "Протирание четверти головы",
+          "Мытьё ног вместе со щиколотками"
+        ],
+        "en": [
+          "Washing the face",
+          "Washing the arms including the elbows",
+          "Wiping a quarter of the head",
+          "Washing the feet including the ankles"
+        ]
+      }
+    },
+    {
+      "title": {
+        "uz": "G'uslda 3 farz",
+        "ru": "3 обязательных элемента гусля",
+        "en": "3 obligatory elements of ghusl"
+      },
+      "items": {
+        "uz": [
+          "Og'izni chayish",
+          "Burunni chayish",
+          "Butun tanani yuvish"
+        ],
+        "ru": [
+          "Полоскание рта",
+          "Промывание носа",
+          "Мытьё всего тела"
+        ],
+        "en": [
+          "Rinsing the mouth",
+          "Rinsing the nose",
+          "Washing the entire body"
+        ]
+      }
+    },
+    {
+      "title": {
+        "uz": "Tayammumda 4 farz",
+        "ru": "4 обязательных элемента таяммума",
+        "en": "4 obligatory elements of tayammum"
+      },
+      "items": {
+        "uz": [
+          "Niyat qilish",
+          "Pok tuproqqa urish",
+          "Yuzga surtish",
+          "Qo'llarni tirsakkacha surtish"
+        ],
+        "ru": [
+          "Намерение",
+          "Удар по чистой земле",
+          "Протирание лица",
+          "Протирание рук до локтей"
+        ],
+        "en": [
+          "Making the intention",
+          "Striking clean soil",
+          "Wiping the face",
+          "Wiping the arms to the elbows"
+        ]
+      }
+    },
+    {
+      "title": {
+        "uz": "Yakka-yakka farzlar",
+        "ru": "Отдельные обязательные предписания",
+        "en": "Individual obligations"
+      },
+      "items": {
+        "uz": [
+          "Amri ma'ruf — yaxshilikka chaqirish (1)",
+          "Nahyi munkar — yomonlikdan qaytarish (1)",
+          "Hayz holatidagi hukmlarga rioya (1)",
+          "Nifos holatidagi hukmlarga rioya (1)",
+          "Diniy ilm izlash (1)"
+        ],
+        "ru": [
+          "Амру-ма'руф — призыв к добру (1)",
+          "Нахйи мункар — удержание от зла (1)",
+          "Соблюдение предписаний о хайде (1)",
+          "Соблюдение предписаний о нифасе (1)",
+          "Стремление к религиозному знанию (1)"
+        ],
+        "en": [
+          "Enjoining good (amr bil-ma'ruf) (1)",
+          "Forbidding evil (nahy anil-munkar) (1)",
+          "Observing the rulings on menstruation (1)",
+          "Observing the rulings on post-natal bleeding (1)",
+          "Seeking religious knowledge (1)"
+        ]
+      }
+    }
+  ],
+  "asmaData": [
+    [
+      "Ar-Rahman",
+      {
+        "uz": "Beniҳoya mehribon",
+        "ru": "Всемилостивый",
+        "en": "The Most Merciful"
+      }
+    ],
+    [
+      "Ar-Rahim",
+      {
+        "uz": "Doimo rahm qiluvchi",
+        "ru": "Милосердный",
+        "en": "The Most Compassionate"
+      }
+    ],
+    [
+      "Al-Malik",
+      {
+        "uz": "Barcha mulkning egasi",
+        "ru": "Владыка",
+        "en": "The King"
+      }
+    ],
+    [
+      "Al-Quddus",
+      {
+        "uz": "Har qanday nuqsondan pok",
+        "ru": "Пресвятой",
+        "en": "The Most Sacred"
+      }
+    ],
+    [
+      "As-Salam",
+      {
+        "uz": "Tinchlik va salomatlik manbai",
+        "ru": "Источник мира",
+        "en": "The Source of Peace"
+      }
+    ],
+    [
+      "Al-Mu'min",
+      {
+        "uz": "Xotirjamlik beruvchi, ishonchli",
+        "ru": "Дарующий безопасность",
+        "en": "The Granter of Security"
+      }
+    ],
+    [
+      "Al-Muhaymin",
+      {
+        "uz": "Hamma narsani nazorat qiluvchi",
+        "ru": "Хранитель",
+        "en": "The Guardian"
+      }
+    ],
+    [
+      "Al-Aziz",
+      {
+        "uz": "Qudratli, yengilmas",
+        "ru": "Могущественный",
+        "en": "The Almighty"
+      }
+    ],
+    [
+      "Al-Jabbar",
+      {
+        "uz": "Ishlarni tuzatuvchi, ulug'vor",
+        "ru": "Всемогущий",
+        "en": "The Compeller"
+      }
+    ],
+    [
+      "Al-Mutakabbir",
+      {
+        "uz": "Buyuklikda yagona",
+        "ru": "Величественный",
+        "en": "The Supreme"
+      }
+    ],
+    [
+      "Al-Khaliq",
+      {
+        "uz": "Yaratuvchi",
+        "ru": "Творец",
+        "en": "The Creator"
+      }
+    ],
+    [
+      "Al-Bari'",
+      {
+        "uz": "Barchani nuqsonsiz yaratuvchi",
+        "ru": "Создатель",
+        "en": "The Maker"
+      }
+    ],
+    [
+      "Al-Musawwir",
+      {
+        "uz": "Shakl-surat beruvchi",
+        "ru": "Придающий форму",
+        "en": "The Fashioner"
+      }
+    ],
+    [
+      "Al-Ghaffar",
+      {
+        "uz": "Ko'p mag'firat qiluvchi",
+        "ru": "Всепрощающий",
+        "en": "The Ever-Forgiving"
+      }
+    ],
+    [
+      "Al-Qahhar",
+      {
+        "uz": "Hamma narsaga g'olib",
+        "ru": "Всепокоряющий",
+        "en": "The Subduer"
+      }
+    ],
+    [
+      "Al-Wahhab",
+      {
+        "uz": "Ko'p ne'mat beruvchi",
+        "ru": "Дарующий",
+        "en": "The Bestower"
+      }
+    ],
+    [
+      "Ar-Razzaq",
+      {
+        "uz": "Rizq beruvchi",
+        "ru": "Наделяющий уделом",
+        "en": "The Provider"
+      }
+    ],
+    [
+      "Al-Fattah",
+      {
+        "uz": "Yopiq ishlarni ochuvchi",
+        "ru": "Открывающий",
+        "en": "The Opener"
+      }
+    ],
+    [
+      "Al-Alim",
+      {
+        "uz": "Hamma narsani biluvchi",
+        "ru": "Всезнающий",
+        "en": "The All-Knowing"
+      }
+    ],
+    [
+      "Al-Qabid",
+      {
+        "uz": "Rizqni tor qiluvchi",
+        "ru": "Сжимающий",
+        "en": "The Constrictor"
+      }
+    ],
+    [
+      "Al-Basit",
+      {
+        "uz": "Rizqni keng qiluvchi",
+        "ru": "Распростирающий",
+        "en": "The Expander"
+      }
+    ],
+    [
+      "Al-Khafid",
+      {
+        "uz": "Kamsituvchi (mag'rurlarni)",
+        "ru": "Принижающий",
+        "en": "The Abaser"
+      }
+    ],
+    [
+      "Ar-Rafi'",
+      {
+        "uz": "Ulug'lovchi (ita'at etuvchilarni)",
+        "ru": "Возвышающий",
+        "en": "The Exalter"
+      }
+    ],
+    [
+      "Al-Mu'izz",
+      {
+        "uz": "Aziz qiluvchi",
+        "ru": "Даритель чести",
+        "en": "The Honorer"
+      }
+    ],
+    [
+      "Al-Muzill",
+      {
+        "uz": "Xor qiluvchi",
+        "ru": "Унижающий",
+        "en": "The Humiliator"
+      }
+    ],
+    [
+      "As-Sami'",
+      {
+        "uz": "Hamma narsani eshituvchi",
+        "ru": "Всеслышащий",
+        "en": "The All-Hearing"
+      }
+    ],
+    [
+      "Al-Basir",
+      {
+        "uz": "Hamma narsani ko'ruvchi",
+        "ru": "Всевидящий",
+        "en": "The All-Seeing"
+      }
+    ],
+    [
+      "Al-Hakam",
+      {
+        "uz": "Adolatli hukm chiqaruvchi",
+        "ru": "Судья",
+        "en": "The Judge"
+      }
+    ],
+    [
+      "Al-Adl",
+      {
+        "uz": "Cheksiz adolatli",
+        "ru": "Справедливый",
+        "en": "The Utterly Just"
+      }
+    ],
+    [
+      "Al-Latif",
+      {
+        "uz": "Nozik ishlarni biluvchi, mehribon",
+        "ru": "Проницательный, добрый",
+        "en": "The Subtle, The Gentle"
+      }
+    ],
+    [
+      "Al-Khabir",
+      {
+        "uz": "Har narsadan xabardor",
+        "ru": "Ведающий",
+        "en": "The All-Aware"
+      }
+    ],
+    [
+      "Al-Halim",
+      {
+        "uz": "Shoshilmas, sabrli",
+        "ru": "Кроткий",
+        "en": "The Forbearing"
+      }
+    ],
+    [
+      "Al-Azim",
+      {
+        "uz": "Buyuk, ulug'",
+        "ru": "Великий",
+        "en": "The Magnificent"
+      }
+    ],
+    [
+      "Al-Ghafur",
+      {
+        "uz": "Juda mag'firatli",
+        "ru": "Прощающий",
+        "en": "The Forgiving"
+      }
+    ],
+    [
+      "Ash-Shakur",
+      {
+        "uz": "Ozgina amalga ko'p ajr beruvchi",
+        "ru": "Благодарный",
+        "en": "The Appreciative"
+      }
+    ],
+    [
+      "Al-Ali",
+      {
+        "uz": "Yuksak, ulug'",
+        "ru": "Всевышний",
+        "en": "The Most High"
+      }
+    ],
+    [
+      "Al-Kabir",
+      {
+        "uz": "Hammadan buyuk",
+        "ru": "Величайший",
+        "en": "The Greatest"
+      }
+    ],
+    [
+      "Al-Hafiz",
+      {
+        "uz": "Saqlovchi, himoyachi",
+        "ru": "Хранитель",
+        "en": "The Preserver"
+      }
+    ],
+    [
+      "Al-Muqit",
+      {
+        "uz": "Rizq-ro'zg'or beruvchi",
+        "ru": "Питающий",
+        "en": "The Sustainer"
+      }
+    ],
+    [
+      "Al-Hasib",
+      {
+        "uz": "Hisob-kitob qiluvchi",
+        "ru": "Учитывающий",
+        "en": "The Reckoner"
+      }
+    ],
+    [
+      "Al-Jalil",
+      {
+        "uz": "Ulug'vorlik egasi",
+        "ru": "Величественный",
+        "en": "The Majestic"
+      }
+    ],
+    [
+      "Al-Karim",
+      {
+        "uz": "Cheksiz saxovatli",
+        "ru": "Щедрый",
+        "en": "The Generous"
+      }
+    ],
+    [
+      "Ar-Raqib",
+      {
+        "uz": "Hamma narsani kuzatuvchi",
+        "ru": "Наблюдающий",
+        "en": "The Watchful"
+      }
+    ],
+    [
+      "Al-Mujib",
+      {
+        "uz": "Duolarga javob beruvchi",
+        "ru": "Отвечающий",
+        "en": "The Responsive"
+      }
+    ],
+    [
+      "Al-Wasi'",
+      {
+        "uz": "Cheksiz keng, rahmati keng",
+        "ru": "Всеобъемлющий",
+        "en": "The All-Encompassing"
+      }
+    ],
+    [
+      "Al-Hakim",
+      {
+        "uz": "Hikmat egasi",
+        "ru": "Мудрый",
+        "en": "The Wise"
+      }
+    ],
+    [
+      "Al-Wadud",
+      {
+        "uz": "Sevuvchi va sevimli",
+        "ru": "Любящий",
+        "en": "The Loving"
+      }
+    ],
+    [
+      "Al-Majid",
+      {
+        "uz": "Ulug'lik va sharaf egasi",
+        "ru": "Славный",
+        "en": "The Glorious"
+      }
+    ],
+    [
+      "Al-Ba'ith",
+      {
+        "uz": "O'lganlarni qayta tiriltiruvchi",
+        "ru": "Воскрешающий",
+        "en": "The Resurrector"
+      }
+    ],
+    [
+      "Ash-Shahid",
+      {
+        "uz": "Hamma narsaga guvoh",
+        "ru": "Свидетель",
+        "en": "The Witness"
+      }
+    ],
+    [
+      "Al-Haqq",
+      {
+        "uz": "Haqiqiy, mutlaq haq",
+        "ru": "Истина",
+        "en": "The Truth"
+      }
+    ],
+    [
+      "Al-Wakil",
+      {
+        "uz": "Ishonib topshiriluvchi",
+        "ru": "Попечитель",
+        "en": "The Trustee"
+      }
+    ],
+    [
+      "Al-Qawi",
+      {
+        "uz": "Beniҳoya kuchli",
+        "ru": "Всесильный",
+        "en": "The Most Strong"
+      }
+    ],
+    [
+      "Al-Matin",
+      {
+        "uz": "Mustahkam, qudratli",
+        "ru": "Непоколебимый",
+        "en": "The Firm"
+      }
+    ],
+    [
+      "Al-Wali",
+      {
+        "uz": "Do'st, homiy",
+        "ru": "Покровитель",
+        "en": "The Protecting Friend"
+      }
+    ],
+    [
+      "Al-Hamid",
+      {
+        "uz": "Har qanday hamdga loyiq",
+        "ru": "Достохвальный",
+        "en": "The Praiseworthy"
+      }
+    ],
+    [
+      "Al-Muhsi",
+      {
+        "uz": "Hamma narsani sanab hisoblovchi",
+        "ru": "Исчисляющий",
+        "en": "The Accounter"
+      }
+    ],
+    [
+      "Al-Mubdi'",
+      {
+        "uz": "Yo'qdan bor qiluvchi",
+        "ru": "Начинающий",
+        "en": "The Originator"
+      }
+    ],
+    [
+      "Al-Mu'id",
+      {
+        "uz": "Qaytadan yaratuvchi",
+        "ru": "Возвращающий",
+        "en": "The Restorer"
+      }
+    ],
+    [
+      "Al-Muhyi",
+      {
+        "uz": "Hayot beruvchi",
+        "ru": "Оживляющий",
+        "en": "The Giver of Life"
+      }
+    ],
+    [
+      "Al-Mumit",
+      {
+        "uz": "O'lim beruvchi",
+        "ru": "Умерщвляющий",
+        "en": "The Bringer of Death"
+      }
+    ],
+    [
+      "Al-Hayy",
+      {
+        "uz": "Doimo tirik",
+        "ru": "Живой",
+        "en": "The Ever-Living"
+      }
+    ],
+    [
+      "Al-Qayyum",
+      {
+        "uz": "O'zi bilan qoim, hammani saqlab turuvchi",
+        "ru": "Сущий",
+        "en": "The Self-Subsisting"
+      }
+    ],
+    [
+      "Al-Wajid",
+      {
+        "uz": "Hech nimaga muhtoj bo'lmagan",
+        "ru": "Изобильный",
+        "en": "The Perceiver"
+      }
+    ],
+    [
+      "Al-Majid",
+      {
+        "uz": "Sharafli, ulug'",
+        "ru": "Славный",
+        "en": "The Illustrious"
+      }
+    ],
+    [
+      "Al-Wahid",
+      {
+        "uz": "Yagona",
+        "ru": "Единственный",
+        "en": "The One"
+      }
+    ],
+    [
+      "As-Samad",
+      {
+        "uz": "Hamma Unga muhtoj, U hech kimga muhtoj emas",
+        "ru": "Самодостаточный",
+        "en": "The Eternal Refuge"
+      }
+    ],
+    [
+      "Al-Qadir",
+      {
+        "uz": "Qodir, kuch-qudrat egasi",
+        "ru": "Могущий",
+        "en": "The Capable"
+      }
+    ],
+    [
+      "Al-Muqtadir",
+      {
+        "uz": "Mutlaq qudrat egasi",
+        "ru": "Всемогущий",
+        "en": "The Powerful"
+      }
+    ],
+    [
+      "Al-Muqaddim",
+      {
+        "uz": "Oldinga qo'yuvchi",
+        "ru": "Выдвигающий вперёд",
+        "en": "The Expediter"
+      }
+    ],
+    [
+      "Al-Mu'akhkhir",
+      {
+        "uz": "Ortga qoldiruvchi",
+        "ru": "Отдаляющий",
+        "en": "The Delayer"
+      }
+    ],
+    [
+      "Al-Awwal",
+      {
+        "uz": "Boshlanishi bo'lmagan avval",
+        "ru": "Первый",
+        "en": "The First"
+      }
+    ],
+    [
+      "Al-Akhir",
+      {
+        "uz": "Oxiri bo'lmagan abadiy",
+        "ru": "Последний",
+        "en": "The Last"
+      }
+    ],
+    [
+      "Az-Zahir",
+      {
+        "uz": "Barcha alomatlarda zohir",
+        "ru": "Явный",
+        "en": "The Manifest"
+      }
+    ],
+    [
+      "Al-Batin",
+      {
+        "uz": "Zoti bilan yashirin",
+        "ru": "Скрытый",
+        "en": "The Hidden"
+      }
+    ],
+    [
+      "Al-Wali (Hokim)",
+      {
+        "uz": "Boshqaruvchi, ishlarni yurituvchi",
+        "ru": "Правящий",
+        "en": "The Governor"
+      }
+    ],
+    [
+      "Al-Muta'ali",
+      {
+        "uz": "Har narsadan yuksak",
+        "ru": "Превознесённый",
+        "en": "The Most Exalted"
+      }
+    ],
+    [
+      "Al-Barr",
+      {
+        "uz": "Ko'p yaxshilik qiluvchi",
+        "ru": "Благодетельный",
+        "en": "The Source of Goodness"
+      }
+    ],
+    [
+      "At-Tawwab",
+      {
+        "uz": "Tavbani qabul qiluvchi",
+        "ru": "Принимающий покаяние",
+        "en": "The Acceptor of Repentance"
+      }
+    ],
+    [
+      "Al-Muntaqim",
+      {
+        "uz": "Zolimlardan intiqom oluvchi",
+        "ru": "Мстящий",
+        "en": "The Avenger"
+      }
+    ],
+    [
+      "Al-Afuww",
+      {
+        "uz": "Juda avf qiluvchi",
+        "ru": "Прощающий",
+        "en": "The Pardoner"
+      }
+    ],
+    [
+      "Ar-Ra'uf",
+      {
+        "uz": "Mehribon, shafqatli",
+        "ru": "Сострадательный",
+        "en": "The Kind"
+      }
+    ],
+    [
+      "Malik al-Mulk",
+      {
+        "uz": "Mulk-saltanatning egasi",
+        "ru": "Владыка царства",
+        "en": "Owner of Sovereignty"
+      }
+    ],
+    [
+      "Dhul-Jalali wal-Ikram",
+      {
+        "uz": "Ulug'lik va karam egasi",
+        "ru": "Обладатель величия и щедрости",
+        "en": "Lord of Majesty and Generosity"
+      }
+    ],
+    [
+      "Al-Muqsit",
+      {
+        "uz": "Adolatni o'rnatuvchi",
+        "ru": "Справедливый",
+        "en": "The Equitable"
+      }
+    ],
+    [
+      "Al-Jami'",
+      {
+        "uz": "Xohlaganini jamlovchi",
+        "ru": "Собирающий",
+        "en": "The Gatherer"
+      }
+    ],
+    [
+      "Al-Ghani",
+      {
+        "uz": "Hech kimga muhtoj emas, boy",
+        "ru": "Богатый",
+        "en": "The Self-Sufficient"
+      }
+    ],
+    [
+      "Al-Mughni",
+      {
+        "uz": "Boylik beruvchi",
+        "ru": "Обогащающий",
+        "en": "The Enricher"
+      }
+    ],
+    [
+      "Al-Mani'",
+      {
+        "uz": "Zarardan saqlovchi",
+        "ru": "Предотвращающий",
+        "en": "The Preventer"
+      }
+    ],
+    [
+      "Ad-Darr",
+      {
+        "uz": "Zarar yetkazishga qodir (hikmat bilan)",
+        "ru": "Наносящий вред (по мудрости)",
+        "en": "The Distresser"
+      }
+    ],
+    [
+      "An-Nafi'",
+      {
+        "uz": "Foyda yetkazuvchi",
+        "ru": "Приносящий пользу",
+        "en": "The Benefactor"
+      }
+    ],
+    [
+      "An-Nur",
+      {
+        "uz": "Nur, yo'l ko'rsatuvchi",
+        "ru": "Свет",
+        "en": "The Light"
+      }
+    ],
+    [
+      "Al-Hadi",
+      {
+        "uz": "To'g'ri yo'lga soluvchi",
+        "ru": "Наставляющий",
+        "en": "The Guide"
+      }
+    ],
+    [
+      "Al-Badi'",
+      {
+        "uz": "Misli ko'rilmagan ijodkor",
+        "ru": "Изобретатель",
+        "en": "The Incomparable Originator"
+      }
+    ],
+    [
+      "Al-Baqi",
+      {
+        "uz": "Abadiy qoluvchi",
+        "ru": "Вечный",
+        "en": "The Everlasting"
+      }
+    ],
+    [
+      "Al-Warith",
+      {
+        "uz": "Hammadan keyin qoluvchi meros egasi",
+        "ru": "Наследующий",
+        "en": "The Inheritor"
+      }
+    ],
+    [
+      "Ar-Rashid",
+      {
+        "uz": "To'g'ri yo'l ko'rsatuvchi",
+        "ru": "Ведущий по верному пути",
+        "en": "The Guide to the Right Path"
+      }
+    ],
+    [
+      "As-Sabur",
+      {
+        "uz": "Beniҳoya sabrli",
+        "ru": "Терпеливый",
+        "en": "The Most Patient"
+      }
+    ]
+  ],
+  "surahData": [
+    {
+      "title": {
+        "uz": "Al-Fotiha",
+        "ru": "Аль-Фатиха",
+        "en": "Al-Fatiha"
+      },
+      "ar": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ﴿١﴾ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ﴿٢﴾ الرَّحْمَٰنِ الرَّحِيمِ ﴿٣﴾ مَالِكِ يَوْمِ الدِّينِ ﴿٤﴾ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ﴿٥﴾ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ﴿٦﴾ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ ﴿٧﴾",
+      "tr": "Bismillahir rahmanir rahim. Alhamdu lillahi rabbil alamin. Ar-rahmanir rahim. Maliki yaumid din. Iyyaka na'budu va iyyaka nasta'in. Ihdinas siratal mustaqim. Siratal lazina an'amta alaihim, gairil magdubi alaihim va lad-dallin.",
+      "uzTxt": "Mehribon va rahmli Alloh nomi bilan. Hamd olamlar Robbi Allohga xosdir. U mehribon va rahmlidir. Qiyomat kunining egasidir. Yolg'iz Senga ibodat qilamiz va yolg'iz Sendan yordam so'raymiz. Bizni to'g'ri yo'lga hidoyat qil — Sen ne'mat bergan zotlarning yo'liga, g'azabga uchraganlar va adashganlarning yo'liga emas.",
+      "ruTxt": "Именем Аллаха, Милостивого, Милосердного. Хвала Аллаху, Господу миров. Милостивому, Милосердному. Владыке Дня воздаяния. Тебе одному мы поклоняемся и Тебя одного молим о помощи. Веди нас прямым путём — путём тех, кого Ты облагодетельствовал, не тех, на кого пал гнев, и не заблудших.",
+      "enTxt": "In the name of Allah, the Most Gracious, the Most Merciful. Praise be to Allah, Lord of all the worlds. The Most Gracious, the Most Merciful. Master of the Day of Judgment. You alone we worship, and You alone we ask for help. Guide us to the straight path — the path of those You have blessed, not of those who earned anger, nor of those who went astray."
+    },
+    {
+      "title": {
+        "uz": "Al-Ixlos",
+        "ru": "Аль-Ихлас",
+        "en": "Al-Ikhlas"
+      },
+      "ar": "قُلْ هُوَ اللَّهُ أَحَدٌ ﴿١﴾ اللَّهُ الصَّمَدُ ﴿٢﴾ لَمْ يَلِدْ وَلَمْ يُولَدْ ﴿٣﴾ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ ﴿٤﴾",
+      "tr": "Qul huvallohu ahad. Allohus samad. Lam yalid va lam yulad. Va lam yakul lahu kufuvan ahad.",
+      "uzTxt": "Ayt: U — Alloh, yagonadir. Alloh — beniyoz (hech kimga muhtoj emas)dir. U tug'magan va tug'ilmagan. Va Unga hech kim teng emas.",
+      "ruTxt": "Скажи: Он — Аллах, Единый. Аллах, Самодостаточный. Не родил и не был рождён. И нет никого, равного Ему.",
+      "enTxt": "Say: He is Allah, the One. Allah, the Self-Sufficient. He begets not, nor was He begotten. And there is none comparable to Him."
+    },
+    {
+      "title": {
+        "uz": "Al-Falaq",
+        "ru": "Аль-Фаляк",
+        "en": "Al-Falaq"
+      },
+      "ar": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ﴿١﴾ مِنْ شَرِّ مَا خَلَقَ ﴿٢﴾ وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ ﴿٣﴾ وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ﴿٤﴾ وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ ﴿٥﴾",
+      "tr": "Qul a'uzu birabbil falaq. Min sharri ma xalaq. Va min sharri g'osiqin iza vaqab. Va min sharrin naffasati fil-uqad. Va min sharri hasidin iza hasad.",
+      "uzTxt": "Ayt: Tong Robbisiga sig'inaman. Yaratgan narsalarning yomonligidan. Zulmat cho'kkanda tunning yomonligidan. Tugunlarga puflovchilarning yomonligidan. Va hasad qilganda hasadchining yomonligidan.",
+      "ruTxt": "Скажи: Прибегаю к Господу рассвета. От зла того, что Он сотворил. От зла мрака, когда он наступает. От зла колдуний, дующих на узлы. От зла завистника, когда он завидует.",
+      "enTxt": "Say: I seek refuge in the Lord of daybreak. From the evil of what He created. From the evil of darkness as it descends. From the evil of those who blow on knots. And from the evil of an envier when he envies."
+    },
+    {
+      "title": {
+        "uz": "An-Nas",
+        "ru": "Ан-Нас",
+        "en": "An-Nas"
+      },
+      "ar": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ ﴿١﴾ مَلِكِ النَّاسِ ﴿٢﴾ إِلَٰهِ النَّاسِ ﴿٣﴾ مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ﴿٤﴾ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ﴿٥﴾ مِنَ الْجِنَّةِ وَالنَّاسِ ﴿٦﴾",
+      "tr": "Qul a'uzu birabbin nas. Malikin nas. Ilahin nas. Min sharril vasvasil hannas. Allazi yuvasvisu fi sudurin nas. Minal jinnati van nas.",
+      "uzTxt": "Ayt: Odamlarning Robbisiga sig'inaman. Odamlarning Podshohiga. Odamlarning Iloh­iga. Vasvasa soluvchi, pinhon bo'ladigan shaytonning yomonligidan. U odamlarning ko'ksiga vasvasa soladi. Jinlardan bo'lsin, odamlardan bo'lsin.",
+      "ruTxt": "Скажи: Прибегаю к Господу людей. Царю людей. Богу людей. От зла наущателя, скрывающегося. Который наущает в груди людей. Из джиннов и людей.",
+      "enTxt": "Say: I seek refuge in the Lord of mankind. The King of mankind. The God of mankind. From the evil of the retreating whisperer. Who whispers in the breasts of mankind. From among the jinn and mankind."
+    },
+    {
+      "title": {
+        "uz": "Al-Kavsar",
+        "ru": "Аль-Каусар",
+        "en": "Al-Kawthar"
+      },
+      "ar": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ ﴿١﴾ فَصَلِّ لِرَبِّكَ وَانْحَرْ ﴿٢﴾ إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ ﴿٣﴾",
+      "tr": "Inna a'taynakal kavsar. Fasalli lirabbika van har. Inna shani'aka huval abtar.",
+      "uzTxt": "Albatta, Biz senga Kavsarni (son-sanoqsiz ne'matni) berdik. Robbing uchun namoz o'qi va qurbonlik qil. Albatta, senga adovat qiluvchining o'zi kuchsizdir (nasli qirqilgandir).",
+      "ruTxt": "Поистине, Мы даровали тебе аль-Каусар (обильное благо). Так совершай намаз ради Господа твоего и приноси жертву. Поистине, твой ненавистник — сам он бесплоден.",
+      "enTxt": "Indeed, We have granted you al-Kawthar (abundant good). So pray to your Lord and sacrifice. Indeed, it is your enemy who is cut off."
+    },
+    {
+      "title": {
+        "uz": "Al-Asr",
+        "ru": "Аль-Аср",
+        "en": "Al-Asr"
+      },
+      "ar": "وَالْعَصْرِ ﴿١﴾ إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ ﴿٢﴾ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ ﴿٣﴾",
+      "tr": "Val asr. Innal insana lafi xusr. Illal lazina amanu va amilus solihati va tavasav bil haqqi va tavasav bis sabr.",
+      "uzTxt": "Asrga qasamki. Albatta, inson ziyondadir. Faqat iymon keltirib, yaxshi amallar qilgan, bir-birlariga haqni va sabrni tavsiya qilganlar bundan mustasno.",
+      "ruTxt": "Клянусь временем! Поистине, человек в убытке. Кроме тех, которые уверовали, совершали праведные деяния, заповедали друг другу истину и заповедали друг другу терпение.",
+      "enTxt": "By time. Indeed, mankind is in loss. Except for those who believe, do righteous deeds, and advise one another to truth and advise one another to patience."
+    }
+  ],
+  "duas": [
+    {
+      "title": {
+        "uz": "Tahorat duosi (boshlanishida)",
+        "ru": "Дуа перед омовением",
+        "en": "Dua before wudu"
+      },
+      "ar": "بِسْمِ اللَّهِ",
+      "tr": "Bismillah",
+      "uzTxt": "Alloh nomi bilan boshlayman.",
+      "ruTxt": "Начинаю с именем Аллаха.",
+      "enTxt": "I begin with the name of Allah."
+    },
+    {
+      "title": {
+        "uz": "Subhanaka",
+        "ru": "Субханака",
+        "en": "Subhanaka"
+      },
+      "ar": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالَى جَدُّكَ وَلَا إِلَهَ غَيْرُكَ",
+      "tr": "Subhanaka Allohumma va bihamdika va tabarakasmuka va ta'ala jadduka va la ilaha g'ayruk",
+      "uzTxt": "Ey Alloh, Sen pok va munazzahsan, hamd Senga xosdir, isming muborak, shoning ulug'dir, Sendan o'zga iloh yo'qdir.",
+      "ruTxt": "О Аллах, Ты пречист и свят, хвала принадлежит Тебе, благословенно имя Твоё, велико величие Твоё, и нет божества, кроме Тебя.",
+      "enTxt": "O Allah, You are perfect and free from all defects, praise be to You, blessed is Your name, exalted is Your majesty, and there is no god but You."
+    },
+    {
+      "title": {
+        "uz": "Ruku tasbehi",
+        "ru": "Тасбих в поясном поклоне",
+        "en": "Tasbih of ruku"
+      },
+      "ar": "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+      "tr": "Subhana rabbiyal azim",
+      "uzTxt": "Buyuk Robbim pokdir (3 marta aytiladi).",
+      "ruTxt": "Пречист мой Великий Господь (произносится 3 раза).",
+      "enTxt": "Glory be to my Magnificent Lord (said 3 times)."
+    },
+    {
+      "title": {
+        "uz": "Ruqudan qiyomga qaytishda",
+        "ru": "При возврате из руку",
+        "en": "Rising from ruku"
+      },
+      "ar": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ",
+      "tr": "Sami' Allohu liman hamidah, Rabbana lakal hamd",
+      "uzTxt": "Alloh Uni hamd etganni eshitdi. Robbimiz, hamd Senga xosdir.",
+      "ruTxt": "Аллах слышит тех, кто восхваляет Его. Господь наш, хвала Тебе.",
+      "enTxt": "Allah hears the one who praises Him. Our Lord, praise is due to You."
+    },
+    {
+      "title": {
+        "uz": "Sajda tasbehi",
+        "ru": "Тасбих в земном поклоне",
+        "en": "Tasbih of sujud"
+      },
+      "ar": "سُبْحَانَ رَبِّيَ الْأَعْلَى",
+      "tr": "Subhana rabbiyal a'la",
+      "uzTxt": "Eng oliy Robbim pokdir (3 marta aytiladi).",
+      "ruTxt": "Пречист мой Всевышний Господь (произносится 3 раза).",
+      "enTxt": "Glory be to my Most High Lord (said 3 times)."
+    },
+    {
+      "title": {
+        "uz": "Ikki sajda orasida",
+        "ru": "Между двумя земными поклонами",
+        "en": "Between the two prostrations"
+      },
+      "ar": "اللَّهُمَّ اغْفِرْ لِي",
+      "tr": "Allohummaghfirli",
+      "uzTxt": "Ey Alloh, meni mag'firat qilgin.",
+      "ruTxt": "О Аллах, прости меня.",
+      "enTxt": "O Allah, forgive me."
+    },
+    {
+      "title": {
+        "uz": "Tashahhud (Attahiyyatu)",
+        "ru": "Ташаххуд (Аттахияту)",
+        "en": "Tashahhud (Attahiyyatu)"
+      },
+      "ar": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+      "tr": "Attahiyyatu lillahi vas-salavatu vat-tayyibat, assalamu alayka ayyuhan-nabiyyu va rahmatullahi va barakatuh",
+      "uzTxt": "Barcha tazim, ibodat va ezgu narsalar Allohga xosdir. Sizga salom bo'lsin, ey Payg'ambar, Allohning rahmati va barakoti ham.",
+      "ruTxt": "Все почести, поклонение и благие деяния принадлежат Аллаху. Мир тебе, о Пророк, milost Аллаха и Его благословения.",
+      "enTxt": "All greetings, prayers, and good deeds belong to Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings."
+    },
+    {
+      "title": {
+        "uz": "Salovot",
+        "ru": "Салават",
+        "en": "Salawat"
+      },
+      "ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ",
+      "tr": "Allohumma salli ala Muhammadin va ala ali Muhammad",
+      "uzTxt": "Ey Alloh, Muhammadga va uning oilasiga rahmat-barakot yubor.",
+      "ruTxt": "О Аллах, ниспошли благословение Мухаммаду и его семье.",
+      "enTxt": "O Allah, send blessings upon Muhammad and his family."
+    },
+    {
+      "title": {
+        "uz": "Salomdan oldingi duo",
+        "ru": "Дуа перед саламом",
+        "en": "Dua before the salam"
+      },
+      "ar": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+      "tr": "Rabbana atina fid-dunya hasanatan va fil-ohirati hasanatan va qina azaban-nar",
+      "uzTxt": "Robbimiz, bizga dunyoda ham, oxiratda ham yaxshilik ber va bizni do'zax azobidan saqla.",
+      "ruTxt": "Господь наш, дай нам добро в этом мире и добро в мире вечном, и убереги нас от мучений Огня.",
+      "enTxt": "Our Lord, grant us good in this world and good in the Hereafter, and protect us from the punishment of the Fire."
+    }
+  ],
+  "faqData": [
+    {
+      "q": {
+        "uz": "Namozni boshlashdan oldin nima qilishim kerak?",
+        "ru": "Что нужно сделать перед началом намаза?",
+        "en": "What must I do before starting the prayer?"
+      },
+      "a": {
+        "uz": "Tahorat olish, tanangiz va kiyimingiz toza bo'lishi, avratni yopish, qiblaga yuzlanish va niyat qilish kerak.",
+        "ru": "Совершить омовение, убедиться в чистоте тела и одежды, закрыть аурат, повернуться к кибле и сделать намерение.",
+        "en": "You must perform wudu, ensure your body and clothing are clean, cover the awrah, face the qibla, and make the intention."
+      }
+    },
+    {
+      "q": {
+        "uz": "Tahoratim buzilsa, namozim ham buziladimi?",
+        "ru": "Если омовение нарушилось, нарушается ли намаз?",
+        "en": "If my wudu breaks, does my prayer also break?"
+      },
+      "a": {
+        "uz": "Ha, tahorat namozning farzlaridan biri, shuning uchun u buzilsa namoz ham darhol buziladi va qaytadan tahorat olib, namozni boshdan boshlash kerak.",
+        "ru": "Да, омовение — одно из обязательных условий намаза, поэтому его нарушение сразу нарушает и намаз; нужно заново совершить омовение и начать намаз сначала.",
+        "en": "Yes, wudu is one of the conditions of prayer, so if it breaks, the prayer breaks immediately too; you must perform wudu again and restart the prayer."
+      }
+    },
+    {
+      "q": {
+        "uz": "Bir vaqt namozni butunlay o'tkazib yuborsam nima qilaman?",
+        "ru": "Что делать, если я полностью пропустил намаз одного времени?",
+        "en": "What should I do if I completely miss a prayer time?"
+      },
+      "a": {
+        "uz": "Imkon topilgan zahoti uni qazo qilib o'qib olasiz — xuddi o'z vaqtidagi kabi tartib va rakat bilan.",
+        "ru": "Как только появится возможность, вы восполняете его (каза) — с тем же порядком и числом ракаатов, что и вовремя.",
+        "en": "As soon as possible, you make it up (qadaa) — with the same order and number of rak'ahs as if performed on time."
+      }
+    },
+    {
+      "q": {
+        "uz": "Ayollar namozni erkaklardan farqli o'qiydimi?",
+        "ru": "Отличается ли намаз женщин от намаза мужчин?",
+        "en": "Does women's prayer differ from men's prayer?"
+      },
+      "a": {
+        "uz": "Umumiy tartib bir xil, lekin ba'zi holatlarda (ruku, sajda, o'tirish) ayollar tanani ko'proq yig'iq va yopiq tutadi. Batafsili \"Namoz\" bo'limida, ayollar tarzini tanlaganda ko'rsatiladi.",
+        "ru": "Общий порядок одинаков, но в некоторых положениях (руку, суджуд, сидение) женщины держат тело более компактно и закрыто. Подробнее — в разделе «Намаз» при выборе женского варианта.",
+        "en": "The general order is the same, but in certain positions (ruku, sujud, sitting) women keep the body more compact and covered. See the \"Prayer\" section with the women's option selected for details."
+      }
+    },
+    {
+      "q": {
+        "uz": "Namoz vaqtida telefon jiringlab qolsa nima bo'ladi?",
+        "ru": "Что будет, если во время намаза зазвонит телефон?",
+        "en": "What happens if my phone rings during prayer?"
+      },
+      "a": {
+        "uz": "O'zi jiringlashi namozni buzmaydi, lekin uni o'chirish uchun ortiqcha va uzoq harakat qilish namozni buzishi mumkin. Iloji bo'lsa, namozdan oldin telefonni ovozsiz rejimga qo'yish tavsiya etiladi.",
+        "ru": "Сам звонок не нарушает намаз, но чрезмерные и продолжительные движения, чтобы его выключить, могут нарушить. Рекомендуется по возможности переводить телефон в беззвучный режим перед намазом.",
+        "en": "The ringing itself does not invalidate the prayer, but excessive, prolonged movement to silence it might. It is recommended to put your phone on silent before prayer whenever possible."
+      }
+    },
+    {
+      "q": {
+        "uz": "Safarda namozni qisqartirish (qasr) mumkinmi?",
+        "ru": "Можно ли сокращать намаз (касr) в пути?",
+        "en": "Can I shorten the prayer (qasr) while traveling?"
+      },
+      "a": {
+        "uz": "Ha, shariatda belgilangan masofadan uzoqroq safarga chiqqan musofir 4 rakatli farz namozlarni (peshin, asr, xufton) 2 rakatga qisqartirib o'qishi mumkin.",
+        "ru": "Да, путешественник, отправившийся в путь на расстояние, установленное шариатом, может сокращать 4-ракаатные обязательные намазы (зухр, аср, иша) до 2 ракаатов.",
+        "en": "Yes, a traveler going on a journey of the distance specified by Sharia may shorten the 4-rak'ah obligatory prayers (Dhuhr, Asr, Isha) to 2 rak'ahs."
+      }
+    },
+    {
+      "q": {
+        "uz": "Kasal bo'lsam, o'tirib yoki yotib namoz o'qisam bo'ladimi?",
+        "ru": "Можно ли молиться сидя или лёжа во время болезни?",
+        "en": "Can I pray sitting or lying down if I am ill?"
+      },
+      "a": {
+        "uz": "Ha, tik turishga yoki ruku-sajdaga imkoni bo'lmagan kishi o'tirib, imkon bo'lmasa yon yotib yoki chalqancha yotib, ishorat bilan o'qishi mumkin.",
+        "ru": "Да, тот, кто не может стоять или совершать руку и суджуд, может молиться сидя, а при невозможности — лёжа на боку или на спине, совершая движения жестами.",
+        "en": "Yes, someone unable to stand or perform ruku and sujud may pray sitting, or if that is also not possible, lying on their side or back, using gestures."
+      }
+    },
+    {
+      "q": {
+        "uz": "Masjidga bormasam, uyda o'qigan namozim qabul bo'ladimi?",
+        "ru": "Принимается ли намаз, совершённый дома, если я не хожу в мечеть?",
+        "en": "Is a prayer performed at home accepted if I don't go to the mosque?"
+      },
+      "a": {
+        "uz": "Ha, namoz qayerda o'qilishidan qat'i nazar qabul bo'ladi, lekin erkaklar uchun jamoat bilan masjidda o'qish alohida katta savobga ega.",
+        "ru": "Да, намаз принимается независимо от места совершения, но для мужчин совершение в мечети с джамаатом имеет особую награду.",
+        "en": "Yes, the prayer is accepted regardless of where it is performed, but for men, praying in congregation at the mosque carries special reward."
+      }
+    }
+  ]
+}
