@@ -77,6 +77,21 @@ def admin_page() -> FileResponse:
     return FileResponse(settings.static_dir / "admin.html")
 
 
+@app.get("/download/app.apk", include_in_schema=False)
+def download_apk() -> FileResponse:
+    apk = settings.static_dir / "NamozApp-debug.apk"
+    return FileResponse(
+        apk,
+        media_type="application/vnd.android.package-archive",
+        filename="NamozApp.apk",
+    )
+
+
+@app.get("/NamozApp.apk", include_in_schema=False)
+def download_apk_alias() -> FileResponse:
+    return download_apk()
+
+
 @app.get("/manifest.webmanifest", include_in_schema=False)
 def manifest() -> dict:
     return {
