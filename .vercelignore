@@ -1,0 +1,9 @@
+.venv
+.venv-1
+__pycache__
+*.pyc
+.git
+android-apk
+1.html
+data/namoz.db
+.env

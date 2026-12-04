@@ -31,3 +31,9 @@ android-apk/app/*.iml
 
 # Vercel
 .vercel
+.vercel
+
+# keystore
+android-apk/namoz-release.keystore
+android-apk/keystore.properties
+*.keystore
