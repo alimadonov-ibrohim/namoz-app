@@ -77,13 +77,14 @@ def admin_page() -> FileResponse:
     return FileResponse(settings.static_dir / "admin.html")
 
 
-@app.get("/download/app.apk", include_in_schema=False)
+@app.api_route("/download/app.apk", methods=["GET", "HEAD"], include_in_schema=False)
 def download_apk() -> FileResponse:
     apk = settings.static_dir / "NamozApp-debug.apk"
     return FileResponse(
         apk,
         media_type="application/vnd.android.package-archive",
         filename="NamozApp.apk",
+        headers={"Content-Disposition": 'attachment; filename="NamozApp.apk"'},
     )
 
 
